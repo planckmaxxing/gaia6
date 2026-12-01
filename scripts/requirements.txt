@@ -1,0 +1,18 @@
+# Core ESA Gaia & Astrometry Python Ecosystem (for future analysis/execution)
+astropy>=6.0
+astroquery>=0.4.7
+numpy>=1.26
+scipy>=1.12
+pandas>=2.2
+
+# Official ESA/DPAC & Community Gaia Packages
+# GaiaXPy (BP/RP XP spectra calibration & synthetic photometry):
+GaiaXPy>=2.1
+# gaiasupdate (DR4 epoch astrometry -> source parameter refitting, https://github.com/esa/gaia-supdate):
+# pip install git+https://github.com/esa/gaia-supdate.git
+# PyGaia (error models & coordinate transforms, https://github.com/agabrown/PyGaia):
+PyGaia>=3.0
+# GaiaUnlimited (survey selection functions, https://github.com/gaia-unlimited/gaiaunlimited):
+gaiaunlimited>=0.3
+# Gaia EDR3/DR3 parallax zero-point correction (Lindegren et al. 2021):
+gaiadr3-zeropoint>=0.0.4

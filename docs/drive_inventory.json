@@ -1,0 +1,400 @@
+{
+  "root_folder_id": "1jRvL_CzT1Z1hBZQzFEGC1eZWU9jjz3IJ",
+  "root_folder_url": "https://drive.google.com/drive/folders/1jRvL_CzT1Z1hBZQzFEGC1eZWU9jjz3IJ",
+  "folders": {
+    "papers": {
+      "id": "1X_l2ihTlM9kkDVZxrW69Kk39xYk67cKZ",
+      "url": "https://drive.google.com/drive/folders/1X_l2ihTlM9kkDVZxrW69Kk39xYk67cKZ"
+    },
+    "papers/01_mission_and_reviews": {
+      "id": "1QFRGd9tsehlndE6e03EohPQfNWCswYh8",
+      "url": "https://drive.google.com/drive/folders/1QFRGd9tsehlndE6e03EohPQfNWCswYh8"
+    },
+    "papers/02_dr1_dr2_edr3": {
+      "id": "1HuU1nHz-BdmpzFPGiRsSH3dQzRAi0ZeI",
+      "url": "https://drive.google.com/drive/folders/1HuU1nHz-BdmpzFPGiRsSH3dQzRAi0ZeI"
+    },
+    "papers/03_dr3_and_fpr": {
+      "id": "1YH9MjW9xQshjEGrMaK6AsJ2Om8NKjxJt",
+      "url": "https://drive.google.com/drive/folders/1YH9MjW9xQshjEGrMaK6AsJ2Om8NKjxJt"
+    },
+    "papers/04_dr4_and_prerelease": {
+      "id": "1KyyflBc8B3yZjA-s62jDFlpUHDFp6DRj",
+      "url": "https://drive.google.com/drive/folders/1KyyflBc8B3yZjA-s62jDFlpUHDFp6DRj"
+    },
+    "docs_and_datamodels": {
+      "id": "1seRH0wSKnV4iDnq_PpZFWURbvacmFJ_o",
+      "url": "https://drive.google.com/drive/folders/1seRH0wSKnV4iDnq_PpZFWURbvacmFJ_o"
+    },
+    "prerelease_and_auxiliary": {
+      "id": "1mGaGGeeaWYh3rB3kVZtDECuqzGC9i2uE",
+      "url": "https://drive.google.com/drive/folders/1mGaGGeeaWYh3rB3kVZtDECuqzGC9i2uE"
+    },
+    "catalogs_and_schemas": {
+      "id": "1nJcBZyf8cyEB6Ca7rXP7dulRx-I2AZKG",
+      "url": "https://drive.google.com/drive/folders/1nJcBZyf8cyEB6Ca7rXP7dulRx-I2AZKG"
+    }
+  },
+  "files": [
+    {
+      "folder": "catalogs_and_schemas",
+      "name": "gaia_aip_tap_tables.xml",
+      "size_bytes": 884221,
+      "size_mb": 0.84,
+      "drive_id": "1oygFz2v_owj_mmKomDjj1JFA28lhaj47",
+      "drive_url": "https://drive.google.com/file/d/1oygFz2v_owj_mmKomDjj1JFA28lhaj47/view"
+    },
+    {
+      "folder": "catalogs_and_schemas",
+      "name": "gaia_ari_tap_tables.xml",
+      "size_bytes": 1218109,
+      "size_mb": 1.16,
+      "drive_id": "1oWSY6lG0AakTgddN-cfiNN48XuxqhYM2",
+      "drive_url": "https://drive.google.com/file/d/1oWSY6lG0AakTgddN-cfiNN48XuxqhYM2/view"
+    },
+    {
+      "folder": "catalogs_and_schemas",
+      "name": "gaia_cdn_bulk_index.json",
+      "size_bytes": 40147,
+      "size_mb": 0.04,
+      "drive_id": "16Oj9ml18CNG1EQjgarCs6Nk-oQtSaztd",
+      "drive_url": "https://drive.google.com/file/d/16Oj9ml18CNG1EQjgarCs6Nk-oQtSaztd/view"
+    },
+    {
+      "folder": "catalogs_and_schemas",
+      "name": "gaia_dr4_expected_tables.csv",
+      "size_bytes": 25710,
+      "size_mb": 0.02,
+      "drive_id": "10Z6abftVcfrurxHdM8Yuf4FRS8kYlk_d",
+      "drive_url": "https://drive.google.com/file/d/10Z6abftVcfrurxHdM8Yuf4FRS8kYlk_d/view"
+    },
+    {
+      "folder": "catalogs_and_schemas",
+      "name": "gaia_dr4_papers.csv",
+      "size_bytes": 8957,
+      "size_mb": 0.01,
+      "drive_id": "1xXJqc4DFOuoEBZKaEx5aR2mpBbmGX7g9",
+      "drive_url": "https://drive.google.com/file/d/1xXJqc4DFOuoEBZKaEx5aR2mpBbmGX7g9/view"
+    },
+    {
+      "folder": "catalogs_and_schemas",
+      "name": "gaia_dr4_pv_and_supp_tables.csv",
+      "size_bytes": 3722,
+      "size_mb": 0.0,
+      "drive_id": "1xCuIW9qZnDKm-L2Ls08UcZbECWc8ufn-",
+      "drive_url": "https://drive.google.com/file/d/1xCuIW9qZnDKm-L2Ls08UcZbECWc8ufn-/view"
+    },
+    {
+      "folder": "docs_and_datamodels",
+      "name": "Gaia_DR3_DraftDataModel.pdf",
+      "size_bytes": 1200795,
+      "size_mb": 1.15,
+      "drive_id": "1PRwxAstjn0IVsJvhezTUE55hHN_o038M",
+      "drive_url": "https://drive.google.com/file/d/1PRwxAstjn0IVsJvhezTUE55hHN_o038M/view"
+    },
+    {
+      "folder": "docs_and_datamodels",
+      "name": "gaia-dr4-prerelease-draft-data-model.pdf",
+      "size_bytes": 2948311,
+      "size_mb": 2.81,
+      "drive_id": "1ksr9vGAF6i_xVh3NR5xPgCOyBIWjL6-H",
+      "drive_url": "https://drive.google.com/file/d/1ksr9vGAF6i_xVh3NR5xPgCOyBIWjL6-H/view"
+    },
+    {
+      "folder": "docs_and_datamodels",
+      "name": "gaia-dr4-prerelease-draft-data-model_2026-06-26.zip",
+      "size_bytes": 2840832,
+      "size_mb": 2.71,
+      "drive_id": "1VezQgOLkze0enDGFGvk6wg05drA30cXB",
+      "drive_url": "https://drive.google.com/file/d/1VezQgOLkze0enDGFGvk6wg05drA30cXB/view"
+    },
+    {
+      "folder": "papers/01_mission_and_reviews",
+      "name": "1609.04153_Prusti_2016_The_Gaia_Mission.pdf",
+      "size_bytes": 4866808,
+      "size_mb": 4.64,
+      "drive_id": "1INiIHU3afgPRI5xh30OpImAPp21C-1Ck",
+      "drive_url": "https://drive.google.com/file/d/1INiIHU3afgPRI5xh30OpImAPp21C-1Ck/view"
+    },
+    {
+      "folder": "papers/01_mission_and_reviews",
+      "name": "1710.10509_Salgado_2017_ESA_Gaia_Archive_DR1.pdf",
+      "size_bytes": 2573243,
+      "size_mb": 2.45,
+      "drive_id": "1ancrLpeozgkFcR5XDofFpuKv4tr6-SrN",
+      "drive_url": "https://drive.google.com/file/d/1ancrLpeozgkFcR5XDofFpuKv4tr6-SrN/view"
+    },
+    {
+      "folder": "papers/01_mission_and_reviews",
+      "name": "2503.01533_Brown_2025_Gaia_Ten_Years_Surveying_Milky_Way.pdf",
+      "size_bytes": 5519791,
+      "size_mb": 5.26,
+      "drive_id": "1fx8bE8dqyXEWP1I8kcOCMo8XNxgswOaR",
+      "drive_url": "https://drive.google.com/file/d/1fx8bE8dqyXEWP1I8kcOCMo8XNxgswOaR/view"
+    },
+    {
+      "folder": "papers/01_mission_and_reviews",
+      "name": "2509.10883_Perryman_2025_Space_Astrometry_with_Gaia_Review.pdf",
+      "size_bytes": 58936958,
+      "size_mb": 56.21,
+      "drive_id": "1NawvcXktp4qBKAcZ0FA2EJt9Ayoc8Trj",
+      "drive_url": "https://drive.google.com/file/d/1NawvcXktp4qBKAcZ0FA2EJt9Ayoc8Trj/view"
+    },
+    {
+      "folder": "papers/02_dr1_dr2_edr3",
+      "name": "1609.04172_Brown_2016_Gaia_DR1_Summary.pdf",
+      "size_bytes": 9781777,
+      "size_mb": 9.33,
+      "drive_id": "1yaDJBPikLC7nT0jPRu1X7KHvnHlGWzMY",
+      "drive_url": "https://drive.google.com/file/d/1yaDJBPikLC7nT0jPRu1X7KHvnHlGWzMY/view"
+    },
+    {
+      "folder": "papers/02_dr1_dr2_edr3",
+      "name": "1804.09365_Brown_2018_Gaia_DR2_Summary.pdf",
+      "size_bytes": 5422527,
+      "size_mb": 5.17,
+      "drive_id": "1DjnHJvYCKcu722JEaGs_962VRB7fr3-i",
+      "drive_url": "https://drive.google.com/file/d/1DjnHJvYCKcu722JEaGs_962VRB7fr3-i/view"
+    },
+    {
+      "folder": "papers/02_dr1_dr2_edr3",
+      "name": "1804.09376_Luri_2018_Gaia_DR2_Using_Gaia_Parallaxes.pdf",
+      "size_bytes": 7745406,
+      "size_mb": 7.39,
+      "drive_id": "1CDMepMRO-bKtBL-lwbAF2eCjl1c6MWez",
+      "drive_url": "https://drive.google.com/file/d/1CDMepMRO-bKtBL-lwbAF2eCjl1c6MWez/view"
+    },
+    {
+      "folder": "papers/02_dr1_dr2_edr3",
+      "name": "2012.01533_Brown_2021_Gaia_EDR3_Summary.pdf",
+      "size_bytes": 657275,
+      "size_mb": 0.63,
+      "drive_id": "1EGjgc4h-Q_3BdmudTSrNx8Fzr1VNbJfM",
+      "drive_url": "https://drive.google.com/file/d/1EGjgc4h-Q_3BdmudTSrNx8Fzr1VNbJfM/view"
+    },
+    {
+      "folder": "papers/02_dr1_dr2_edr3",
+      "name": "2012.01742_Lindegren_2021_Gaia_EDR3_Parallax_Bias.pdf",
+      "size_bytes": 10476846,
+      "size_mb": 9.99,
+      "drive_id": "1Z-7g3mMwzs6Tnt3i_sy_GxoSQH8JZBND",
+      "drive_url": "https://drive.google.com/file/d/1Z-7g3mMwzs6Tnt3i_sy_GxoSQH8JZBND/view"
+    },
+    {
+      "folder": "papers/02_dr1_dr2_edr3",
+      "name": "2012.01916_Riello_2021_Gaia_EDR3_Photometric_Content_Validation.pdf",
+      "size_bytes": 20032919,
+      "size_mb": 19.1,
+      "drive_id": "1NKfJEXYWlab0VWdejwoyKy4Wzn9cFW45",
+      "drive_url": "https://drive.google.com/file/d/1NKfJEXYWlab0VWdejwoyKy4Wzn9cFW45/view"
+    },
+    {
+      "folder": "papers/02_dr1_dr2_edr3",
+      "name": "2012.03380_Lindegren_2021_Gaia_EDR3_Astrometric_Solution.pdf",
+      "size_bytes": 13249401,
+      "size_mb": 12.64,
+      "drive_id": "1klqZzc_pcmL7FwS2b5BBsXoTY33twi-J",
+      "drive_url": "https://drive.google.com/file/d/1klqZzc_pcmL7FwS2b5BBsXoTY33twi-J/view"
+    },
+    {
+      "folder": "papers/03_dr3_and_fpr",
+      "name": "2206.05561_Tanga_2023_Gaia_DR3_Solar_System_Survey.pdf",
+      "size_bytes": 12148453,
+      "size_mb": 11.59,
+      "drive_id": "11GcudsI-2y8qCB4YaCj1vfUhOnInUia0",
+      "drive_url": "https://drive.google.com/file/d/11GcudsI-2y8qCB4YaCj1vfUhOnInUia0/view"
+    },
+    {
+      "folder": "papers/03_dr3_and_fpr",
+      "name": "2206.05591_Evans_2023_Gaia_DR3_GAPS_Andromeda_Photometric_Survey.pdf",
+      "size_bytes": 2624202,
+      "size_mb": 2.5,
+      "drive_id": "1RboU0YYFnpLoZHQQndoebVqQq1oeUQYH",
+      "drive_url": "https://drive.google.com/file/d/1RboU0YYFnpLoZHQQndoebVqQq1oeUQYH/view"
+    },
+    {
+      "folder": "papers/03_dr3_and_fpr",
+      "name": "2206.05595_Arenou_2023_Gaia_DR3_Stellar_Multiplicity.pdf",
+      "size_bytes": 20296427,
+      "size_mb": 19.36,
+      "drive_id": "1c9mbknHs5LpO7cQr60t-UEPSeJPm3fm6",
+      "drive_url": "https://drive.google.com/file/d/1c9mbknHs5LpO7cQr60t-UEPSeJPm3fm6/view"
+    },
+    {
+      "folder": "papers/03_dr3_and_fpr",
+      "name": "2206.05681_BailerJones_2023_Gaia_DR3_Extragalactic_Content.pdf",
+      "size_bytes": 16883588,
+      "size_mb": 16.1,
+      "drive_id": "1k2RoVcRJCvDtvDcklo0eUwJNzdZwKWNw",
+      "drive_url": "https://drive.google.com/file/d/1k2RoVcRJCvDtvDcklo0eUwJNzdZwKWNw/view"
+    },
+    {
+      "folder": "papers/03_dr3_and_fpr",
+      "name": "2206.05864_Creevey_2023_Gaia_DR3_Apsis_I_Overview.pdf",
+      "size_bytes": 5231986,
+      "size_mb": 4.99,
+      "drive_id": "1S4YtDwj09ZYejTF44i2u66z7XStoL1eV",
+      "drive_url": "https://drive.google.com/file/d/1S4YtDwj09ZYejTF44i2u66z7XStoL1eV/view"
+    },
+    {
+      "folder": "papers/03_dr3_and_fpr",
+      "name": "2206.05902_Katz_2023_Gaia_DR3_Radial_Velocities_Validation.pdf",
+      "size_bytes": 5987951,
+      "size_mb": 5.71,
+      "drive_id": "1VB6ufnLaP1iJOi2aI_tTIhweW9vHYhmz",
+      "drive_url": "https://drive.google.com/file/d/1VB6ufnLaP1iJOi2aI_tTIhweW9vHYhmz/view"
+    },
+    {
+      "folder": "papers/03_dr3_and_fpr",
+      "name": "2206.06143_DeAngeli_2023_Gaia_DR3_BPRP_Processing_Validation.pdf",
+      "size_bytes": 7495874,
+      "size_mb": 7.15,
+      "drive_id": "1AKCfRuyfmaZjHHa9hsU_6mdwLGeXz7nc",
+      "drive_url": "https://drive.google.com/file/d/1AKCfRuyfmaZjHHa9hsU_6mdwLGeXz7nc/view"
+    },
+    {
+      "folder": "papers/03_dr3_and_fpr",
+      "name": "2206.06205_Montegriffo_2023_Gaia_DR3_BPRP_External_Calibration.pdf",
+      "size_bytes": 8221710,
+      "size_mb": 7.84,
+      "drive_id": "18p3y3XtyXBo0T-McylYmM1UKJ9NIOJ6I",
+      "drive_url": "https://drive.google.com/file/d/18p3y3XtyXBo0T-McylYmM1UKJ9NIOJ6I/view"
+    },
+    {
+      "folder": "papers/03_dr3_and_fpr",
+      "name": "2206.06416_Eyer_2023_Gaia_DR3_Variability_Summary.pdf",
+      "size_bytes": 1099868,
+      "size_mb": 1.05,
+      "drive_id": "1Ur1ZdozezPiPTUvU4tXR8f3PsLJw3esC",
+      "drive_url": "https://drive.google.com/file/d/1Ur1ZdozezPiPTUvU4tXR8f3PsLJw3esC/view"
+    },
+    {
+      "folder": "papers/03_dr3_and_fpr",
+      "name": "2208.00211_Vallenari_2023_Gaia_DR3_Summary.pdf",
+      "size_bytes": 1324639,
+      "size_mb": 1.26,
+      "drive_id": "1FZKCMGZUe3CuvarTNUyRisE4taIVOKh6",
+      "drive_url": "https://drive.google.com/file/d/1FZKCMGZUe3CuvarTNUyRisE4taIVOKh6/view"
+    },
+    {
+      "folder": "papers/03_dr3_and_fpr",
+      "name": "2310.06051_Gaia_FPR_2023_LPV_Radial_Velocity_TimeSeries.pdf",
+      "size_bytes": 3771819,
+      "size_mb": 3.6,
+      "drive_id": "1jLz-wRmyAot0ne7vfxDJ2FXirlvIJVX7",
+      "drive_url": "https://drive.google.com/file/d/1jLz-wRmyAot0ne7vfxDJ2FXirlvIJVX7/view"
+    },
+    {
+      "folder": "papers/03_dr3_and_fpr",
+      "name": "2310.06175_Gaia_FPR_2023_Diffuse_Interstellar_Bands.pdf",
+      "size_bytes": 21658091,
+      "size_mb": 20.65,
+      "drive_id": "1lp_oG748-uzU2Wts827x9tgkMburq0Tv",
+      "drive_url": "https://drive.google.com/file/d/1lp_oG748-uzU2Wts827x9tgkMburq0Tv/view"
+    },
+    {
+      "folder": "papers/03_dr3_and_fpr",
+      "name": "2310.06295_Gaia_FPR_2023_Gravitationally_Lensed_Quasars.pdf",
+      "size_bytes": 17416679,
+      "size_mb": 16.61,
+      "drive_id": "16dLvxvJa3a3MAPj9VHRSfcorQXluLmeK",
+      "drive_url": "https://drive.google.com/file/d/16dLvxvJa3a3MAPj9VHRSfcorQXluLmeK/view"
+    },
+    {
+      "folder": "papers/03_dr3_and_fpr",
+      "name": "2310.06551_Gaia_FPR_2023_Omega_Centauri_SIF_Images.pdf",
+      "size_bytes": 5793442,
+      "size_mb": 5.53,
+      "drive_id": "1oj8rOMRKbl-sr7fnyChRVjXF7SGRsgbu",
+      "drive_url": "https://drive.google.com/file/d/1oj8rOMRKbl-sr7fnyChRVjXF7SGRsgbu/view"
+    },
+    {
+      "folder": "papers/03_dr3_and_fpr",
+      "name": "2310.14699_Gaia_FPR_2023_Asteroid_Orbital_Solutions.pdf",
+      "size_bytes": 5787507,
+      "size_mb": 5.52,
+      "drive_id": "1Y_EdY9GLv4hiM01EtNNeDTGqlcFmMM6a",
+      "drive_url": "https://drive.google.com/file/d/1Y_EdY9GLv4hiM01EtNNeDTGqlcFmMM6a/view"
+    },
+    {
+      "folder": "papers/04_dr4_and_prerelease",
+      "name": "2310.03562_Harrison_2023_SEAPipe_Source_Environment_Analysis_DR4.pdf",
+      "size_bytes": 2223238,
+      "size_mb": 2.12,
+      "drive_id": "18PVgiSPAvN2p9kbIHVhZoNJIPt8pYHrS",
+      "drive_url": "https://drive.google.com/file/d/18PVgiSPAvN2p9kbIHVhZoNJIPt8pYHrS/view"
+    },
+    {
+      "folder": "papers/04_dr4_and_prerelease",
+      "name": "2404.10486_Panuzzo_2024_Gaia_BH3_33Msun_BlackHole_DR4_Prerelease.pdf",
+      "size_bytes": 2548944,
+      "size_mb": 2.43,
+      "drive_id": "1n-fCZ0Z5cDYaCMVbCcr9BEXqqn1db9zz",
+      "drive_url": "https://drive.google.com/file/d/1n-fCZ0Z5cDYaCMVbCcr9BEXqqn1db9zz/view"
+    },
+    {
+      "folder": "papers/04_dr4_and_prerelease",
+      "name": "2602.20906_Gaia_DR4_2026_DriftScan_PSF_Modelling.pdf",
+      "size_bytes": 2744676,
+      "size_mb": 2.62,
+      "drive_id": "1tzhcNQOGmEO96Gc8Dh-HQ-g4L2qaD9lM",
+      "drive_url": "https://drive.google.com/file/d/1tzhcNQOGmEO96Gc8Dh-HQ-g4L2qaD9lM/view"
+    },
+    {
+      "folder": "papers/04_dr4_and_prerelease",
+      "name": "2605.23388_Gaia_DR4_2026_Extragalactic_Classifications_Performance.pdf",
+      "size_bytes": 12917646,
+      "size_mb": 12.32,
+      "drive_id": "134oUnf2JKO7wKqR9I7dXR_uZ1YdtB1Y9",
+      "drive_url": "https://drive.google.com/file/d/134oUnf2JKO7wKqR9I7dXR_uZ1YdtB1Y9/view"
+    },
+    {
+      "folder": "papers/04_dr4_and_prerelease",
+      "name": "2607.00264_Gaia_DR4_2026_FLAME_Stellar_Masses_Ages.pdf",
+      "size_bytes": 1512326,
+      "size_mb": 1.44,
+      "drive_id": "1JlbrJboS7DKquxb0KXRpmiKhqPrZ0kx1",
+      "drive_url": "https://drive.google.com/file/d/1JlbrJboS7DKquxb0KXRpmiKhqPrZ0kx1/view"
+    },
+    {
+      "folder": "papers/04_dr4_and_prerelease",
+      "name": "2611.06915_Gaia_DR4_2026_Epochalypse_Simulated_Epoch_Astrometry.pdf",
+      "size_bytes": 4414248,
+      "size_mb": 4.21,
+      "drive_id": "1S1x6wgvPyJCtZHqF4Rj-6QODKGeMXGW3",
+      "drive_url": "https://drive.google.com/file/d/1S1x6wgvPyJCtZHqF4Rj-6QODKGeMXGW3/view"
+    },
+    {
+      "folder": "prerelease_and_auxiliary",
+      "name": "GAIA_DR4_PRERELEASE_EPOCH_ASTROMETRY_RAW.xml",
+      "size_bytes": 1183282,
+      "size_mb": 1.13,
+      "drive_id": "1HAtEhpCuaiOamgT21z2nT7-Edfd4k-gF",
+      "drive_url": "https://drive.google.com/file/d/1HAtEhpCuaiOamgT21z2nT7-Edfd4k-gF/view"
+    },
+    {
+      "folder": "prerelease_and_auxiliary",
+      "name": "GaiaEDR3_passbands_zeropoints.zip",
+      "size_bytes": 27941,
+      "size_mb": 0.03,
+      "drive_id": "1zCpFrfhT5GoC08OgodmqI9-pdWNJ4Ib-",
+      "drive_url": "https://drive.google.com/file/d/1zCpFrfhT5GoC08OgodmqI9-pdWNJ4Ib-/view"
+    },
+    {
+      "folder": "prerelease_and_auxiliary",
+      "name": "RUWE_DR3.zip",
+      "size_bytes": 1101725,
+      "size_mb": 1.05,
+      "drive_id": "14yrQwhcDdxJaOodDiK5bqFAjCCEO9yg4",
+      "drive_url": "https://drive.google.com/file/d/14yrQwhcDdxJaOodDiK5bqFAjCCEO9yg4/view"
+    },
+    {
+      "folder": "prerelease_and_auxiliary",
+      "name": "gaia-dr4-prerelease-epoch-astrometry_2026-06-26.zip",
+      "size_bytes": 625651,
+      "size_mb": 0.6,
+      "drive_id": "1EHZ9bRKdjDsYvGOs61YBbnY_y79t0YFb",
+      "drive_url": "https://drive.google.com/file/d/1EHZ9bRKdjDsYvGOs61YBbnY_y79t0YFb/view"
+    }
+  ]
+}
