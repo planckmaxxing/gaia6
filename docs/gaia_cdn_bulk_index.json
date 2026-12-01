@@ -1,0 +1,986 @@
+{
+  "base_browser_url": "https://cdn.gea.esac.esa.int/Gaia/",
+  "s3_api_endpoint": "https://gaia.eu-1.cdn77-storage.com/",
+  "releases": {
+    "gdr1": {
+      "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr1/",
+      "top_files": [
+        {
+          "key": "Gaia/gdr1/_license.txt",
+          "size_bytes": 109,
+          "url": "https://cdn.gea.esac.esa.int/Gaia/gdr1/_license.txt"
+        }
+      ],
+      "categories": {
+        "gaia_source": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr1/gaia_source/",
+          "subdirectories": [
+            {
+              "name": "csv",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr1/gaia_source/csv/"
+            },
+            {
+              "name": "fits",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr1/gaia_source/fits/"
+            },
+            {
+              "name": "votable",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr1/gaia_source/votable/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "tgas_source": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr1/tgas_source/",
+          "subdirectories": [
+            {
+              "name": "csv",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr1/tgas_source/csv/"
+            },
+            {
+              "name": "fits",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr1/tgas_source/fits/"
+            },
+            {
+              "name": "votable",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr1/tgas_source/votable/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        }
+      }
+    },
+    "gdr2": {
+      "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/",
+      "top_files": [
+        {
+          "key": "Gaia/gdr2/_citation.txt",
+          "size_bytes": 171,
+          "url": "https://cdn.gea.esac.esa.int/Gaia/gdr2/_citation.txt"
+        },
+        {
+          "key": "Gaia/gdr2/_disclaimer.txt",
+          "size_bytes": 921,
+          "url": "https://cdn.gea.esac.esa.int/Gaia/gdr2/_disclaimer.txt"
+        },
+        {
+          "key": "Gaia/gdr2/_license.txt",
+          "size_bytes": 109,
+          "url": "https://cdn.gea.esac.esa.int/Gaia/gdr2/_license.txt"
+        }
+      ],
+      "categories": {
+        "aux_allwise_agn_gdr2_cross_id": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/aux_allwise_agn_gdr2_cross_id/",
+          "subdirectories": [
+            {
+              "name": "csv",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/aux_allwise_agn_gdr2_cross_id/csv/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "aux_iers_gdr2_cross_id": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/aux_iers_gdr2_cross_id/",
+          "subdirectories": [
+            {
+              "name": "csv",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/aux_iers_gdr2_cross_id/csv/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "aux_sso_orbit_residuals": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/aux_sso_orbit_residuals/",
+          "subdirectories": [
+            {
+              "name": "csv",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/aux_sso_orbit_residuals/csv/"
+            }
+          ],
+          "file_count_first_page": 1,
+          "sample_files": [
+            "https://cdn.gea.esac.esa.int/Gaia/gdr2/aux_sso_orbit_residuals/MD5SUM.txt"
+          ]
+        },
+        "aux_sso_orbits": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/aux_sso_orbits/",
+          "subdirectories": [
+            {
+              "name": "csv",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/aux_sso_orbits/csv/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "gaia_source": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/gaia_source/",
+          "subdirectories": [
+            {
+              "name": "csv",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/gaia_source/csv/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "gaia_source_with_rv": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/gaia_source_with_rv/",
+          "subdirectories": [
+            {
+              "name": "csv",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/gaia_source_with_rv/csv/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "light_curves": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/light_curves/",
+          "subdirectories": [
+            {
+              "name": "csv",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/light_curves/csv/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "ruwe": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/ruwe/",
+          "subdirectories": [
+            {
+              "name": "csv",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/ruwe/csv/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "sso_observation": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/sso_observation/",
+          "subdirectories": [
+            {
+              "name": "csv",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/sso_observation/csv/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "sso_source": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/sso_source/",
+          "subdirectories": [
+            {
+              "name": "csv",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/sso_source/csv/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "vari_cepheid": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/vari_cepheid/",
+          "subdirectories": [
+            {
+              "name": "csv",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/vari_cepheid/csv/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "vari_classifier_result": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/vari_classifier_result/",
+          "subdirectories": [
+            {
+              "name": "csv",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/vari_classifier_result/csv/"
+            }
+          ],
+          "file_count_first_page": 1,
+          "sample_files": [
+            "https://cdn.gea.esac.esa.int/Gaia/gdr2/vari_classifier_result/MD5SUM.txt"
+          ]
+        },
+        "vari_long_period_variable": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/vari_long_period_variable/",
+          "subdirectories": [
+            {
+              "name": "csv",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/vari_long_period_variable/csv/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "vari_rotation_modulation": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/vari_rotation_modulation/",
+          "subdirectories": [
+            {
+              "name": "csv",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/vari_rotation_modulation/csv/"
+            },
+            {
+              "name": "fits",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/vari_rotation_modulation/fits/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "vari_rrlyrae": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/vari_rrlyrae/",
+          "subdirectories": [
+            {
+              "name": "csv",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/vari_rrlyrae/csv/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "vari_short_timescale": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/vari_short_timescale/",
+          "subdirectories": [
+            {
+              "name": "csv",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/vari_short_timescale/csv/"
+            },
+            {
+              "name": "fits",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/vari_short_timescale/fits/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "vari_time_series_statistics": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/vari_time_series_statistics/",
+          "subdirectories": [
+            {
+              "name": "csv",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr2/vari_time_series_statistics/csv/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        }
+      }
+    },
+    "gdr3": {
+      "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/",
+      "top_files": [
+        {
+          "key": "Gaia/gdr3/_catalogue_sizes.txt",
+          "size_bytes": 2293,
+          "url": "https://cdn.gea.esac.esa.int/Gaia/gdr3/_catalogue_sizes.txt"
+        },
+        {
+          "key": "Gaia/gdr3/_citation.txt",
+          "size_bytes": 160,
+          "url": "https://cdn.gea.esac.esa.int/Gaia/gdr3/_citation.txt"
+        },
+        {
+          "key": "Gaia/gdr3/_disclaimer.txt",
+          "size_bytes": 1199,
+          "url": "https://cdn.gea.esac.esa.int/Gaia/gdr3/_disclaimer.txt"
+        },
+        {
+          "key": "Gaia/gdr3/_license.txt",
+          "size_bytes": 109,
+          "url": "https://cdn.gea.esac.esa.int/Gaia/gdr3/_license.txt"
+        },
+        {
+          "key": "Gaia/gdr3/_readme.txt",
+          "size_bytes": 1267,
+          "url": "https://cdn.gea.esac.esa.int/Gaia/gdr3/_readme.txt"
+        }
+      ],
+      "categories": {
+        "Astrophysical_parameters": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Astrophysical_parameters/",
+          "subdirectories": [
+            {
+              "name": "astrophysical_parameters",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Astrophysical_parameters/astrophysical_parameters/"
+            },
+            {
+              "name": "astrophysical_parameters_supp",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Astrophysical_parameters/astrophysical_parameters_supp/"
+            },
+            {
+              "name": "mcmc_samples_gsp_phot",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Astrophysical_parameters/mcmc_samples_gsp_phot/"
+            },
+            {
+              "name": "mcmc_samples_msc",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Astrophysical_parameters/mcmc_samples_msc/"
+            },
+            {
+              "name": "oa_neuron_information",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Astrophysical_parameters/oa_neuron_information/"
+            },
+            {
+              "name": "oa_neuron_xp_spectra",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Astrophysical_parameters/oa_neuron_xp_spectra/"
+            },
+            {
+              "name": "total_galactic_extinction_map",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Astrophysical_parameters/total_galactic_extinction_map/"
+            },
+            {
+              "name": "total_galactic_extinction_map_opt",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Astrophysical_parameters/total_galactic_extinction_map_opt/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "Auxiliary": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Auxiliary/",
+          "subdirectories": [],
+          "file_count_first_page": 1,
+          "sample_files": [
+            "https://cdn.gea.esac.esa.int/Gaia/gdr3/Auxiliary/_readme.txt"
+          ]
+        },
+        "Cross-match": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Cross-match/",
+          "subdirectories": [
+            {
+              "name": "ravedr6_best_neighbour",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Cross-match/ravedr6_best_neighbour/"
+            },
+            {
+              "name": "ravedr6_join",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Cross-match/ravedr6_join/"
+            },
+            {
+              "name": "ravedr6_neighbourhood",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Cross-match/ravedr6_neighbourhood/"
+            }
+          ],
+          "file_count_first_page": 1,
+          "sample_files": [
+            "https://cdn.gea.esac.esa.int/Gaia/gdr3/Cross-match/_readme.txt"
+          ]
+        },
+        "Extra-galactic": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Extra-galactic/",
+          "subdirectories": [
+            {
+              "name": "galaxy_candidates",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Extra-galactic/galaxy_candidates/"
+            },
+            {
+              "name": "galaxy_catalogue_name",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Extra-galactic/galaxy_catalogue_name/"
+            },
+            {
+              "name": "qso_candidates",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Extra-galactic/qso_candidates/"
+            },
+            {
+              "name": "qso_catalogue_name",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Extra-galactic/qso_catalogue_name/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "Non-single_stars": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Non-single_stars/",
+          "subdirectories": [
+            {
+              "name": "nss_acceleration_astro",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Non-single_stars/nss_acceleration_astro/"
+            },
+            {
+              "name": "nss_non_linear_spectro",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Non-single_stars/nss_non_linear_spectro/"
+            },
+            {
+              "name": "nss_two_body_orbit",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Non-single_stars/nss_two_body_orbit/"
+            },
+            {
+              "name": "nss_vim_fl",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Non-single_stars/nss_vim_fl/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "Performance_verification": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Performance_verification/",
+          "subdirectories": [
+            {
+              "name": "binary_masses",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Performance_verification/binary_masses/"
+            },
+            {
+              "name": "chemical_cartography",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Performance_verification/chemical_cartography/"
+            },
+            {
+              "name": "gold_sample_carbon_stars",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Performance_verification/gold_sample_carbon_stars/"
+            },
+            {
+              "name": "gold_sample_fgkm_stars",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Performance_verification/gold_sample_fgkm_stars/"
+            },
+            {
+              "name": "gold_sample_oba_stars",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Performance_verification/gold_sample_oba_stars/"
+            },
+            {
+              "name": "gold_sample_solar_analogues",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Performance_verification/gold_sample_solar_analogues/"
+            },
+            {
+              "name": "gold_sample_spss",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Performance_verification/gold_sample_spss/"
+            },
+            {
+              "name": "gold_sample_ucd",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Performance_verification/gold_sample_ucd/"
+            },
+            {
+              "name": "sso_orbits",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Performance_verification/sso_orbits/"
+            },
+            {
+              "name": "synthetic_photometry_gspc",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Performance_verification/synthetic_photometry_gspc/"
+            },
+            {
+              "name": "vari_spurious_signals",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Performance_verification/vari_spurious_signals/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "Photometry": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Photometry/",
+          "subdirectories": [
+            {
+              "name": "epoch_photometry",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Photometry/epoch_photometry/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "Reference_frame": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Reference_frame/",
+          "subdirectories": [
+            {
+              "name": "gaia_crf3_xm",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Reference_frame/gaia_crf3_xm/"
+            }
+          ],
+          "file_count_first_page": 1,
+          "sample_files": [
+            "https://cdn.gea.esac.esa.int/Gaia/gdr3/Reference_frame/_readme.txt"
+          ]
+        },
+        "Science_alerts": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Science_alerts/",
+          "subdirectories": [
+            {
+              "name": "alerts_mixedin_sourceids",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Science_alerts/alerts_mixedin_sourceids/"
+            },
+            {
+              "name": "science_alert",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Science_alerts/science_alert/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "Simulation": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Simulation/",
+          "subdirectories": [],
+          "file_count_first_page": 1,
+          "sample_files": [
+            "https://cdn.gea.esac.esa.int/Gaia/gdr3/Simulation/_readme.txt"
+          ]
+        },
+        "Solar_system": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Solar_system/",
+          "subdirectories": [
+            {
+              "name": "sso_observation",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Solar_system/sso_observation/"
+            },
+            {
+              "name": "sso_reflectance_spectrum",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Solar_system/sso_reflectance_spectrum/"
+            },
+            {
+              "name": "sso_source",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Solar_system/sso_source/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "Spectroscopy": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Spectroscopy/",
+          "subdirectories": [
+            {
+              "name": "rvs_mean_spectrum",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Spectroscopy/rvs_mean_spectrum/"
+            },
+            {
+              "name": "xp_continuous_mean_spectrum",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Spectroscopy/xp_continuous_mean_spectrum/"
+            },
+            {
+              "name": "xp_sampled_mean_spectrum",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Spectroscopy/xp_sampled_mean_spectrum/"
+            },
+            {
+              "name": "xp_summary",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Spectroscopy/xp_summary/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "Variability": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Variability/",
+          "subdirectories": [
+            {
+              "name": "vari_agn",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Variability/vari_agn/"
+            },
+            {
+              "name": "vari_cepheid",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Variability/vari_cepheid/"
+            },
+            {
+              "name": "vari_classifier_class_definition",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Variability/vari_classifier_class_definition/"
+            },
+            {
+              "name": "vari_classifier_definition",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Variability/vari_classifier_definition/"
+            },
+            {
+              "name": "vari_classifier_result",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Variability/vari_classifier_result/"
+            },
+            {
+              "name": "vari_compact_companion",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Variability/vari_compact_companion/"
+            },
+            {
+              "name": "vari_eclipsing_binary",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Variability/vari_eclipsing_binary/"
+            },
+            {
+              "name": "vari_epoch_radial_velocity",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Variability/vari_epoch_radial_velocity/"
+            },
+            {
+              "name": "vari_long_period_variable",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Variability/vari_long_period_variable/"
+            },
+            {
+              "name": "vari_microlensing",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Variability/vari_microlensing/"
+            },
+            {
+              "name": "vari_ms_oscillator",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Variability/vari_ms_oscillator/"
+            },
+            {
+              "name": "vari_planetary_transit",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Variability/vari_planetary_transit/"
+            },
+            {
+              "name": "vari_planetary_transit_13june2022",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Variability/vari_planetary_transit_13june2022/"
+            },
+            {
+              "name": "vari_rad_vel_statistics",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Variability/vari_rad_vel_statistics/"
+            },
+            {
+              "name": "vari_rotation_modulation",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Variability/vari_rotation_modulation/"
+            },
+            {
+              "name": "vari_rrlyrae",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Variability/vari_rrlyrae/"
+            },
+            {
+              "name": "vari_short_timescale",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Variability/vari_short_timescale/"
+            },
+            {
+              "name": "vari_summary",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/Variability/vari_summary/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "gaia_source": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/gaia_source/",
+          "subdirectories": [],
+          "file_count_first_page": 1000,
+          "sample_files": [
+            "https://cdn.gea.esac.esa.int/Gaia/gdr3/gaia_source/GaiaSource_000000-003111.csv.gz",
+            "https://cdn.gea.esac.esa.int/Gaia/gdr3/gaia_source/GaiaSource_003112-005263.csv.gz",
+            "https://cdn.gea.esac.esa.int/Gaia/gdr3/gaia_source/GaiaSource_005264-006601.csv.gz"
+          ]
+        }
+      }
+    },
+    "gedr3": {
+      "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/",
+      "top_files": [
+        {
+          "key": "Gaia/gedr3/_catalogue_sizes.txt",
+          "size_bytes": 1231,
+          "url": "https://cdn.gea.esac.esa.int/Gaia/gedr3/_catalogue_sizes.txt"
+        },
+        {
+          "key": "Gaia/gedr3/_citation.txt",
+          "size_bytes": 160,
+          "url": "https://cdn.gea.esac.esa.int/Gaia/gedr3/_citation.txt"
+        },
+        {
+          "key": "Gaia/gedr3/_disclaimer.txt",
+          "size_bytes": 924,
+          "url": "https://cdn.gea.esac.esa.int/Gaia/gedr3/_disclaimer.txt"
+        },
+        {
+          "key": "Gaia/gedr3/_license.txt",
+          "size_bytes": 109,
+          "url": "https://cdn.gea.esac.esa.int/Gaia/gedr3/_license.txt"
+        }
+      ],
+      "categories": {
+        "ECSV_headers": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/ECSV_headers/",
+          "subdirectories": [],
+          "file_count_first_page": 37,
+          "sample_files": [
+            "https://cdn.gea.esac.esa.int/Gaia/gedr3/ECSV_headers/agn_cross_id.header",
+            "https://cdn.gea.esac.esa.int/Gaia/gedr3/ECSV_headers/allwise_best_neighbour.header",
+            "https://cdn.gea.esac.esa.int/Gaia/gedr3/ECSV_headers/allwise_neighbourhood.header"
+          ]
+        },
+        "auxiliary": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/auxiliary/",
+          "subdirectories": [
+            {
+              "name": "agn_cross_id",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/auxiliary/agn_cross_id/"
+            },
+            {
+              "name": "commanded_scan_law",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/auxiliary/commanded_scan_law/"
+            },
+            {
+              "name": "dr2_neighbourhood",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/auxiliary/dr2_neighbourhood/"
+            },
+            {
+              "name": "frame_rotator_source",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/auxiliary/frame_rotator_source/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "cross_match": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/",
+          "subdirectories": [
+            {
+              "name": "allwise_best_neighbour",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/allwise_best_neighbour/"
+            },
+            {
+              "name": "allwise_neighbourhood",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/allwise_neighbourhood/"
+            },
+            {
+              "name": "apassdr9_best_neighbour",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/apassdr9_best_neighbour/"
+            },
+            {
+              "name": "apassdr9_join",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/apassdr9_join/"
+            },
+            {
+              "name": "apassdr9_neighbourhood",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/apassdr9_neighbourhood/"
+            },
+            {
+              "name": "gsc23_best_neighbour",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/gsc23_best_neighbour/"
+            },
+            {
+              "name": "gsc23_join",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/gsc23_join/"
+            },
+            {
+              "name": "gsc23_neighbourhood",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/gsc23_neighbourhood/"
+            },
+            {
+              "name": "hipparcos2_best_neighbour",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/hipparcos2_best_neighbour/"
+            },
+            {
+              "name": "hipparcos2_neighbourhood",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/hipparcos2_neighbourhood/"
+            },
+            {
+              "name": "panstarrs1_best_neighbour",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/panstarrs1_best_neighbour/"
+            },
+            {
+              "name": "panstarrs1_join",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/panstarrs1_join/"
+            },
+            {
+              "name": "panstarrs1_neighbourhood",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/panstarrs1_neighbourhood/"
+            },
+            {
+              "name": "ravedr5_best_neighbour",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/ravedr5_best_neighbour/"
+            },
+            {
+              "name": "ravedr5_join",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/ravedr5_join/"
+            },
+            {
+              "name": "ravedr5_neighbourhood",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/ravedr5_neighbourhood/"
+            },
+            {
+              "name": "sdssdr13_best_neighbour",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/sdssdr13_best_neighbour/"
+            },
+            {
+              "name": "sdssdr13_join",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/sdssdr13_join/"
+            },
+            {
+              "name": "sdssdr13_neighbourhood",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/sdssdr13_neighbourhood/"
+            },
+            {
+              "name": "skymapperdr2_best_neighbour",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/skymapperdr2_best_neighbour/"
+            },
+            {
+              "name": "skymapperdr2_join",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/skymapperdr2_join/"
+            },
+            {
+              "name": "skymapperdr2_neighbourhood",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/skymapperdr2_neighbourhood/"
+            },
+            {
+              "name": "tmasspscxsc_best_neighbour",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/tmasspscxsc_best_neighbour/"
+            },
+            {
+              "name": "tmasspscxsc_join",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/tmasspscxsc_join/"
+            },
+            {
+              "name": "tmasspscxsc_neighbourhood",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/tmasspscxsc_neighbourhood/"
+            },
+            {
+              "name": "tycho2tdsc_merge_best_neighbour",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/tycho2tdsc_merge_best_neighbour/"
+            },
+            {
+              "name": "tycho2tdsc_merge_neighbourhood",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/tycho2tdsc_merge_neighbourhood/"
+            },
+            {
+              "name": "urat1_best_neighbour",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/urat1_best_neighbour/"
+            },
+            {
+              "name": "urat1_neighbourhood",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/cross_match/urat1_neighbourhood/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "dpac_curated_external_catalogues": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/dpac_curated_external_catalogues/",
+          "subdirectories": [
+            {
+              "name": "tycho2tdsc_merge",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/dpac_curated_external_catalogues/tycho2tdsc_merge/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "gaia_source": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/gaia_source/",
+          "subdirectories": [],
+          "file_count_first_page": 981,
+          "sample_files": [
+            "https://cdn.gea.esac.esa.int/Gaia/gedr3/gaia_source/GaiaSource_000000-003111.csv.gz",
+            "https://cdn.gea.esac.esa.int/Gaia/gedr3/gaia_source/GaiaSource_003112-005263.csv.gz",
+            "https://cdn.gea.esac.esa.int/Gaia/gedr3/gaia_source/GaiaSource_005264-006601.csv.gz"
+          ]
+        },
+        "simulation": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/simulation/",
+          "subdirectories": [
+            {
+              "name": "gaia_source_simulation",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/simulation/gaia_source_simulation/"
+            },
+            {
+              "name": "gaia_universe_model",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gedr3/simulation/gaia_universe_model/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        }
+      }
+    },
+    "gfpr": {
+      "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gfpr/",
+      "top_files": [
+        {
+          "key": "Gaia/gfpr/_catalogue_sizes.txt",
+          "size_bytes": 624,
+          "url": "https://cdn.gea.esac.esa.int/Gaia/gfpr/_catalogue_sizes.txt"
+        },
+        {
+          "key": "Gaia/gfpr/_citation.txt",
+          "size_bytes": 172,
+          "url": "https://cdn.gea.esac.esa.int/Gaia/gfpr/_citation.txt"
+        },
+        {
+          "key": "Gaia/gfpr/_disclaimer.txt",
+          "size_bytes": 1188,
+          "url": "https://cdn.gea.esac.esa.int/Gaia/gfpr/_disclaimer.txt"
+        },
+        {
+          "key": "Gaia/gfpr/_license.txt",
+          "size_bytes": 109,
+          "url": "https://cdn.gea.esac.esa.int/Gaia/gfpr/_license.txt"
+        },
+        {
+          "key": "Gaia/gfpr/_readme.txt",
+          "size_bytes": 689,
+          "url": "https://cdn.gea.esac.esa.int/Gaia/gfpr/_readme.txt"
+        }
+      ],
+      "categories": {
+        "Crowded_fields": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gfpr/Crowded_fields/",
+          "subdirectories": [
+            {
+              "name": "crowded_field_source",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gfpr/Crowded_fields/crowded_field_source/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "Extra-galactic": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gfpr/Extra-galactic/",
+          "subdirectories": [
+            {
+              "name": "lens_candidates",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gfpr/Extra-galactic/lens_candidates/"
+            },
+            {
+              "name": "lens_catalogue_name",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gfpr/Extra-galactic/lens_catalogue_name/"
+            },
+            {
+              "name": "lens_observation",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gfpr/Extra-galactic/lens_observation/"
+            },
+            {
+              "name": "lens_outlier",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gfpr/Extra-galactic/lens_outlier/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "Solar_system": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gfpr/Solar_system/",
+          "subdirectories": [
+            {
+              "name": "sso_observation",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gfpr/Solar_system/sso_observation/"
+            },
+            {
+              "name": "sso_source",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gfpr/Solar_system/sso_source/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "Spectroscopy": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gfpr/Spectroscopy/",
+          "subdirectories": [
+            {
+              "name": "interstellar_medium_params",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gfpr/Spectroscopy/interstellar_medium_params/"
+            },
+            {
+              "name": "interstellar_medium_spectra",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gfpr/Spectroscopy/interstellar_medium_spectra/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        },
+        "Variability": {
+          "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gfpr/Variability/",
+          "subdirectories": [
+            {
+              "name": "vari_epoch_radial_velocity",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gfpr/Variability/vari_epoch_radial_velocity/"
+            },
+            {
+              "name": "vari_long_period_variable",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gfpr/Variability/vari_long_period_variable/"
+            },
+            {
+              "name": "vari_rad_vel_statistics",
+              "browse_url": "https://cdn.gea.esac.esa.int/?prefix=Gaia/gfpr/Variability/vari_rad_vel_statistics/"
+            }
+          ],
+          "file_count_first_page": 0,
+          "sample_files": []
+        }
+      }
+    }
+  }
+}

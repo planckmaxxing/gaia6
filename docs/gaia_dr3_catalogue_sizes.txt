@@ -1,0 +1,120 @@
+NOTE: All sizes are in SI units, e.g. multiples of 1000 bytes, 
+rather than binary units, e.g. multiples of 2^10 or 1024 bytes
+
+
+757G    gaia_source/
+
+
+Astrophysical_parameters:
+-------------------------
+258G	astrophysical_parameters
+202G	astrophysical_parameters_supp
+3.3T	mcmc_samples_gsp_phot
+1.4T	mcmc_samples_msc
+332K	oa_neuron_information
+885K	oa_neuron_xp_spectra
+40M	total_galactic_extinction_map
+12M	total_galactic_extinction_map_opt
+
+
+Auxiliary:
+----------
+(Tables available in EDR3 repository)
+
+
+Cross-match:
+------------
+11M	ravedr6_best_neighbour
+3.5M	ravedr6_join
+15M	ravedr6_neighbourhood
+(More tables available in EDR3 repository)
+
+
+Extra-galactic:
+---------------
+426M	galaxy_candidates
+16M	galaxy_catalogue_name
+386M	qso_candidates
+27M	qso_catalogue_name
+
+
+Non-single_stars:
+-----------------
+91M	nss_acceleration_astro
+4.4M	nss_non_linear_spectro
+169M	nss_two_body_orbit
+234K	nss_vim_fl
+
+
+Performance_verification:
+-------------------------
+7.2M    binary_masses
+1.2G    chemical_cartography
+156k    gold_sample_carbon_stars
+157M    gold_sample_fgkm_stars
+24M     gold_sample_oba_stars
+70k     gold_sample_solar_analogues
+17k     gold_sample_spss
+803k    gold_sample_ucd
+91M     sso_orbits
+43G     synthetic_photometric_gspc
+2.1G    vari_spurious_signals
+
+
+Photometry:
+-----------
+74G	epoch_photometry
+
+
+Reference_frame:
+----------------
+70M	gaia_crf3_xm
+(More tables available in EDR3 repository)
+
+
+Science_alerts:
+---------------
+13K	alerts_mixedin_sourceids
+78K	science_alert
+
+
+Simulation:
+-----------
+(Tables available in EDR3 repository)
+
+
+Solar_system:
+-------------
+4.7G	sso_observation
+14M	sso_reflectance_spectrum
+2.3M	sso_source
+
+
+Spectroscopy:
+-------------
+21G	rvs_mean_spectrum
+3.7T	xp_continuous_mean_spectrum
+115G	xp_sampled_mean_spectrum
+9.8G	xp_summary
+
+
+Variability:
+------------
+36M	vari_agn
+15M	vari_cepheid
+13K	vari_classifier_class_definition
+13K	vari_classifier_definition
+171M	vari_classifier_result
+8.0M	vari_compact_companion
+367M	vari_eclipsing_binary
+5.3M	vari_epoch_radial_velocity
+41M	vari_long_period_variable
+1.2M	vari_microlensing
+12M	vari_ms_oscillator
+795K	vari_planetary_transit
+795k	vari_planetary_transit_13june2022
+4.8M	vari_rad_vel_statistics
+583M	vari_rotation_modulation
+126M	vari_rrlyrae
+32M	vari_short_timescale
+3.2G	vari_summary
